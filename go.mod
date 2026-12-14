@@ -1,6 +1,6 @@
 module github.com/nextmn/ue-lite
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/nextmn/cli-xdg v0.0.1
